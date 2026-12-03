@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+SYSPULSE.app/
+*.zip
+*.dmg
+Resources/AppIcon.iconset/
+Resources/AppIcon.icns
